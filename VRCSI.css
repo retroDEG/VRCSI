@@ -1,9 +1,18 @@
-@import url('https://discordstyles.github.io/RadialStatus/RadialStatus.css');
+/* === Server icon outer wrapper === */
+div[role="treeitem"][data-list-item-id^="guildsnav"] {
+    border-radius: 50%;
+    overflow: hidden;
+}
 
-.visual-refresh {
+/* === Actual server image === */
+div[role="treeitem"][data-list-item-id^="guildsnav"] img {
+    border-radius: 50%;
+    object-fit: cover;
+}
 
-  .icon__6e9f8 {
-    border-radius: var(--radius-round)
-
-    }
-  }
+/* === Folder preview server images === */
+[class$="folderPreview"] > div {
+    border-radius: 50% !important;
+    width: 18px;
+    height: 18px;
+}
